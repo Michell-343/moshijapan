@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#FBF6F1">
+<!-- Solo si publicas el frontend aparte (p. ej. GitHub Pages): pega aquí la URL HTTPS del backend,
+     terminada en /api/restaurant/text. Déjalo vacío si abres la app desde el propio servidor Node. -->
+<meta name="restaurant-text-api" content="">
+<title>Japonés en contexto · Tu primer pedido en Tokio</title>
+<script>
+if (window.location.protocol === 'file:') {
+  window.location.replace('http://127.0.0.1:3000/');
+}
+</script>
+<link rel="stylesheet" href="src/styles.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@500;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+<div id="app"></div>
+<script defer src="src/assets.js"></script>
+<script defer src="src/icons.js"></script>
+<script defer src="src/restaurant-data.js"></script>
+<script defer src="src/japanese.js"></script>
+<script defer src="src/session.js"></script>
+<script defer src="src/conversation-local.js"></script>
+<script defer src="src/conversation-service.js"></script>
+<script defer src="src/guided-tour.js"></script>
+<script defer src="src/screens.js"></script>
+</body>
+</html>

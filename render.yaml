@@ -1,0 +1,17 @@
+# Despliegue en Render (https://render.com) desde el repositorio de GitHub.
+# Sirve la app y la API de Deepgram desde la misma URL HTTPS.
+services:
+  - type: web
+    name: japones-en-contexto
+    runtime: node
+    plan: free
+    buildCommand: node --version
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: "24"
+      - key: DEEPGRAM_API_KEY
+        sync: false   # Render la pide al crear el servicio; nunca la subas a GitHub.
+      - key: APP_ORIGIN
+        sync: false   # Opcional: orígenes externos permitidos (p. ej. https://tu-app.streamlit.app), separados por comas.

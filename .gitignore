@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+node_modules/
+__pycache__/
+.venv/
+japones-en-contexto-preview.html
+REFERENCIAS_ CHAT DEEPGRAM/
+*.ai
